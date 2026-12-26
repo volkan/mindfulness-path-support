@@ -38,6 +38,7 @@ nav a { font-weight: 650; }
 .language-switch { font-size: .95rem; }
 .card { padding: 1.25rem; background: #fffefa; border: 1px solid #d7d3c8; border-radius: 1rem; }
 .muted { color: #5c615b; }
+.daily-lead { font-size: 1.15rem; }
 .contact { display: inline-block; padding: .65rem .9rem; border-radius: .6rem; background: #165c4b; color: #fff; font-weight: 650; text-decoration: none; }
 .contact:hover { background: #0f4438; }
 footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #d7d3c8; font-size: .9rem; }
